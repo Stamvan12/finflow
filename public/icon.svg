@@ -1,0 +1,26 @@
+<svg width="192" height="192" viewBox="0 0 192 192" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="192" height="192" rx="48" fill="url(#gradient)"/>
+  
+  <!-- Gradient Definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Dollar Sign Icon -->
+  <g transform="translate(96, 96)">
+    <!-- Background Circle -->
+    <circle cx="0" cy="0" r="60" fill="rgba(255,255,255,0.2)"/>
+    
+    <!-- Dollar Sign -->
+    <path d="M -8 -40 L -8 -50 L 8 -50 L 8 -40 M -20 -30 Q -20 -40 -10 -45 L 20 -45 Q 30 -40 30 -25 Q 30 -15 20 -10 L -10 -10 M 8 40 L 8 50 L -8 50 L -8 40 M 20 30 Q 20 40 10 45 L -20 45 Q -30 40 -30 25 Q -30 15 -20 10 L 10 10 M -10 -45 L -10 45 M 10 -45 L 10 45" 
+          stroke="white" 
+          stroke-width="8" 
+          fill="none" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"/>
+  </g>
+</svg>

@@ -1,26 +1,128 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+@theme {
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+:root {
+  color-scheme: light;
+  /* Force browser standard elements to light mode */
+
+  /* Neobrutalism Palette */
+  --background: #F7F7F7;
+  /* Soft Off-White for lower contrast with cards */
+  --foreground: #000000;
+  /* Pure Black for max contrast */
+
+  --neo-primary: #FF9F1C;
+  /* Orange */
+  --neo-secondary: #FF4081;
+  /* Pink */
+  --neo-success: #2EC4B6;
+  /* Teal/Green */
+  --neo-accent: #6C5CE7;
+  /* Purple */
+  --neo-warning: #FFB703;
+  /* Yellow */
+  --neo-error: #FF3333;
+  /* Red */
+
+  --neo-border: #000000;
+  --neo-shadow: #000000;
+}
+
+/* Dark mode removed to enforce consistent Neobrutalism Light Theme */
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* Neobrutalism Utilities */
+
+/* Card style: Thick border, hard shadow */
+.neo-card {
+  background-color: white;
+  border: 3px solid var(--neo-border);
+  box-shadow: 6px 6px 0px 0px var(--neo-shadow);
+  border-radius: 12px;
+  transition: all 0.2s ease-in-out;
+}
+
+.neo-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0px 0px var(--neo-shadow);
+}
+
+/* Button style */
+.neo-button {
+  border: 3px solid var(--neo-border);
+  box-shadow: 4px 4px 0px 0px var(--neo-shadow);
+  border-radius: 8px;
+  font-weight: 700;
+  text-transform: uppercase;
+  transition: all 0.1s;
+}
+
+.neo-button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px 0px var(--neo-shadow);
+}
+
+.neo-input {
+  border: 3px solid var(--neo-border);
+  box-shadow: 4px 4px 0px 0px var(--neo-shadow);
+  border-radius: 8px;
+  padding: 0.75rem;
+  outline: none;
+  background: white;
+  transition: all 0.2s;
+}
+
+.neo-input:focus {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px 0px var(--neo-shadow);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+  border-left: 3px solid var(--neo-border);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--neo-success);
+  border: 3px solid var(--neo-border);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--neo-accent);
+}
+
+/* Animations that fit the theme - snappy instead of smooth float */
+@keyframes shake {
+
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+
+  25% {
+    transform: rotate(2deg);
+  }
+
+  75% {
+    transform: rotate(-2deg);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+.animate-neo-shake {
+  animation: shake 0.3s ease-in-out;
 }
